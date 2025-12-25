@@ -1,0 +1,53 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+    </head>
+
+
+
+
+    <body>
+            <div class="tittle ">
+        <h1>THE PRODUCT </h1>
+    </div>
+
+    <div class="main w-75 py-4 mx-auto">
+        <label for="productName">productName</label>
+        <input id="productName" class="form-control my-2" type="text">
+        <label for="productPrice">productPrice</label>
+        <input id="productPrice" class="form-control my-2" type="text">
+        <label for="productCategory">productCategory</label>
+        <input id="productCategory" class="form-control my-2" type="text">
+        <label for="productDesc">productDesc</label>
+        <textarea id="productDesc" class="form-control my-2" name="" id=""></textarea>
+
+            <button id="addBtn" class="btn btn-info">Add your Product</button>
+
+    </div>
+
+    <div class="search w-50 py-3 mx-auto">
+        <label for="productSearch">searchProduct...</label>
+        <input onkeyup="searchProduct(this.value)" id="productSearch" class="form-control my-2" type="text">
+    </div>
+
+    <div class="as">
+        <table class="table">
+            <thead>
+                <th>index</th>
+                <th>productName</th>
+                <th>productPrice</th>
+                <th>productCategory</th>
+                <th>productDesc</th>
+                <th>update</th>
+                <th>delete</th>
+            </thead>
+            <tbody id="tableRow">
+               
+            </tbody>
+        </table>
+    </div>
+
+        <script src="main.js"></script>
+    </body>
+</html>
